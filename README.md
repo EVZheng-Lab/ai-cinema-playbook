@@ -23,7 +23,7 @@
 | 编号 | 叙事情境 | 适用触发词（给 Agent 检索用） | 原型出处 | 核心工艺与难点 | 文档与样本入口 |
 |---|---|---|---|---|---|
 | **01** | **第二人格外化（镜面对峙与接管）** | 人格分裂、心魔对峙、请神上身、被鬼上身、角色黑化、潜意识博弈、镜中异变 | 《泥脸 / 泥面人》（*Clayface*, 2026） | 左人右镜 N 轮反打 · 单场景影调反推 · **渐变生长物理形变** | [PLAYBOOK.md](scenes/01-alter-ego-mirror/PLAYBOOK.md) · [分镜拆组表](scenes/01-alter-ego-mirror/example-pig-in-mirror/storyboard.md) · [H3 提示词](scenes/01-alter-ego-mirror/example-pig-in-mirror/prompts-minimax-h3.md) · [HappyWan 提示词](scenes/01-alter-ego-mirror/example-pig-in-mirror/prompts-happywan.md) |
-| **02** | **用光：说一句感觉，写出光** | 孤独、审判、危险、温暖、神秘、亲密、思念、剪影、顶光、光柱、伦勃朗、黄昏、冷暖对比 | 《泥脸 / 泥面人》（*Clayface*, 2026）70 场分场用光 | 感觉词 → 9 种打法 + 旋钮 · 一轮写出光段提示词 · 镜头内光不变（防频闪） | [用光手册.md](scenes/02-lighting/用光手册.md) · [用光与调度知识库.md](scenes/02-lighting/用光与调度知识库.md) |
+| **02** | **用光：说一句感觉，写出光** | 孤独、审判、危险、温暖、神秘、亲密、思念、剪影、顶光、光柱、伦勃朗、黄昏、冷暖对比 | 《泥脸 / 泥面人》（*Clayface*, 2026）70 场分场用光 | 感觉词 → 9 种打法 + 旋钮 · 一轮写出光段提示词 · 镜头内光不变（防频闪） | [用光手册.md](scenes/02-lighting/用光手册.md) · [用光与调度知识库.md](scenes/02-lighting/用光与调度知识库.md) · [第 4 轮 25 组对比](scenes/02-lighting/round4-handbook-test/README.md) · [10 场复刻](scenes/02-lighting/remake-10-scenes/README.md) · [本期工作流](scenes/02-lighting/workflows/README.md) |
 
 *(后续每期持续追加……)*
 
@@ -62,7 +62,10 @@ ai-cinema-playbook/
     │           └── HappyWan_720P_S5.mp4
     └── 02-lighting/                                         # 02：用光
         ├── 用光手册.md                                        # 丢给 AI 用：说一句感觉 → 写出光段提示词
-        └── 用光与调度知识库.md                                # 手册底稿：14 条配方 + 全片基调块 + 片中时间码
+        ├── 用光与调度知识库.md                                # 手册底稿：14 条配方 + 全片基调块 + 片中时间码
+        ├── round4-handbook-test/                            # 第 4 轮：25 组「按手册 vs 只写原话」提示词 + 视频 + HappyWan
+        ├── remake-10-scenes/                                # 10 场复刻：N / K / HappyWan 三版提示词 + 成片
+        └── workflows/                                       # 本期 21:9 两段式 H3 工作流（API 格式）
 ```
 
 ---

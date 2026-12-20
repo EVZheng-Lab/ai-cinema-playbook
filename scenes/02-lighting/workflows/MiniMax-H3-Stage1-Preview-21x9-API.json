@@ -1,0 +1,337 @@
+{
+  "115": {
+    "inputs": {
+      "aspect_ratio": "21:9 (Ultrawide)",
+      "megapixels": 0.4,
+      "multiple": 32
+    },
+    "class_type": "ResolutionSelector",
+    "_meta": {
+      "title": "Resolution Selector (Size)"
+    }
+  },
+  "119": {
+    "inputs": {
+      "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE加载器"
+    }
+  },
+  "120": {
+    "inputs": {
+      "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "VAE加载器"
+    }
+  },
+  "123": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "K采样器选择"
+    }
+  },
+  "124": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": 8,
+      "denoise": 1,
+      "model": [
+        "127",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "基础调度器"
+    }
+  },
+  "125": {
+    "inputs": {
+      "noise": [
+        "129",
+        0
+      ],
+      "guider": [
+        "126",
+        0
+      ],
+      "sampler": [
+        "123",
+        0
+      ],
+      "sigmas": [
+        "124",
+        0
+      ],
+      "latent_image": [
+        "136",
+        1
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "自定义采样器(高级)"
+    }
+  },
+  "126": {
+    "inputs": {
+      "model": [
+        "206",
+        0
+      ],
+      "conditioning": [
+        "136",
+        0
+      ]
+    },
+    "class_type": "BasicGuider",
+    "_meta": {
+      "title": "基础引导"
+    }
+  },
+  "127": {
+    "inputs": {
+      "unet_name": "minimax_h3_ref2va_pruned_bf16.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "UNET加载器"
+    }
+  },
+  "128": {
+    "inputs": {
+      "clip_name": "qwen3vl_32b_minimax_h3_ultra_uncensored_heretic_int8_convrot.safetensors",
+      "type": "minimax",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "CLIP加载器"
+    }
+  },
+  "129": {
+    "inputs": {
+      "noise_seed": 20261219
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "随机噪波"
+    }
+  },
+  "131": {
+    "inputs": {
+      "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17",
+      "values.a": [
+        "132",
+        0
+      ]
+    },
+    "class_type": "ComfyMathExpression",
+    "_meta": {
+      "title": "数学表达式"
+    }
+  },
+  "132": {
+    "inputs": {
+      "value": 8
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Float (Duration)"
+    }
+  },
+  "136": {
+    "inputs": {
+      "prompt": [
+        "138",
+        0
+      ],
+      "width": [
+        "115",
+        0
+      ],
+      "height": [
+        "115",
+        1
+      ],
+      "length": [
+        "131",
+        1
+      ],
+      "ref_image_size": "match",
+      "clip": [
+        "128",
+        0
+      ],
+      "vae": [
+        "119",
+        0
+      ],
+      "audio_vae": [
+        "120",
+        0
+      ],
+      "ref_images.ref_image_0": [
+        "140",
+        0
+      ],
+      "ref_images.ref_image_1": [
+        "141",
+        0
+      ]
+    },
+    "class_type": "MiniMaxH3ReferenceToVideo",
+    "_meta": {
+      "title": "MiniMax H3 Reference to Video"
+    }
+  },
+  "138": {
+    "inputs": {
+      "value": "subject_definitions:\n<Subject 1> is the tiny rented room in an urban village in <Picture 1>: bare concrete floor, old yellowed plaster walls, a small aluminium window high on the left wall with a faded floral cloth curtain, an old spring mattress lying directly on the floor with a rumpled sheet, a folding table with takeaway boxes, cardboard boxes in the corner.\n<Subject 2> is the man in <Picture 2>: short black hair, a clean-shaven face, a loose grey tank top, black shorts, barefoot.\n\nsummary:\n[reference generation] After his business has collapsed, <Subject 2> lies alone on the old mattress on the floor of <Subject 1>, at rock bottom. One continuous 8-second shot.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): partially_preserved - the layout, walls, furniture and props from <Picture 1>; lighting is defined below.\n<Subject 2> (appears in [Shot 1]): fully_preserved - his face, hair, makeup and costume from <Picture 2>.\n\ndetailed_description:\nCinematic shot of <Subject 2> in <Subject 1>. A single hard shaft of cool white daylight enters through the small curtained window at the top-left of the frame, just outside the TOP edge, and cuts diagonally down across the concrete room toward the old mattress on the right. The shaft settles in a tight pool on the mattress and on the small lying figure. A thin haze hangs in the room, so the shaft is faintly visible in the air. The rest of the room stays dark: FRAME LEFT, the corners and the bare concrete floor fall to near black. Key-to-fill about 8:1, about 65% of the frame in shadow. NO warm light, NO fill light from the camera side. The lighting stays constant for the whole shot. From the very first frame the light is already exactly like this, at full strength.\nNo subtitles or on-screen captions appear.\n[Shot 1] Extreme wide shot from a high corner of the room at slightly above eye level, the whole room in frame, the mattress in the right-centre of the frame; <Subject 2> is small in the frame. He lies curled on his side on the mattress with his back to the window, completely still. At about 00:04.000 he slowly rolls onto his back and lies staring at the ceiling with his eyes open, still to the end.\n\noverall_soundscape:\nA quiet room: muffled neighbours arguing through the wall, a distant motorbike, his slow breathing.\n\nnon_diegetic_music:\nNone."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Input Text (Prompt)"
+    }
+  },
+  "140": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "loc_01.png"
+    }
+  },
+  "141": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "char_01.png"
+    }
+  },
+  "201": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "lora_name": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+      "strength_model": 1,
+      "model": [
+        "127",
+        0
+      ]
+    }
+  },
+  "202": {
+    "class_type": "PathchSageAttentionKJ",
+    "inputs": {
+      "sage_attention": "auto",
+      "allow_compile": false,
+      "model": [
+        "201",
+        0
+      ]
+    }
+  },
+  "203": {
+    "class_type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+    "inputs": {
+      "model": [
+        "202",
+        0
+      ]
+    }
+  },
+  "206": {
+    "class_type": "MiniMaxH3SigmaShift",
+    "inputs": {
+      "shift_video": 6,
+      "shift_audio": 3,
+      "model": [
+        "203",
+        0
+      ]
+    }
+  },
+  "210": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "125",
+        1
+      ]
+    }
+  },
+  "310": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "125",
+        1
+      ],
+      "vae": [
+        "119",
+        0
+      ]
+    }
+  },
+  "311": {
+    "class_type": "VAEDecodeAudio",
+    "inputs": {
+      "samples": [
+        "125",
+        1
+      ],
+      "vae": [
+        "120",
+        0
+      ]
+    }
+  },
+  "312": {
+    "class_type": "VHS_VideoCombine",
+    "inputs": {
+      "images": [
+        "310",
+        0
+      ],
+      "audio": [
+        "311",
+        0
+      ],
+      "frame_rate": 24,
+      "loop_count": 0,
+      "filename_prefix": "wfc/nmr_01K_preview",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 12,
+      "save_metadata": false,
+      "trim_to_audio": false,
+      "pingpong": false,
+      "save_output": true
+    }
+  },
+  "320": {
+    "class_type": "SaveLatent",
+    "inputs": {
+      "samples": [
+        "210",
+        0
+      ],
+      "filename_prefix": "latents/nmr_01K_v"
+    }
+  },
+  "321": {
+    "class_type": "SaveLatent",
+    "inputs": {
+      "samples": [
+        "210",
+        1
+      ],
+      "filename_prefix": "latents/nmr_01K_a"
+    }
+  }
+}
