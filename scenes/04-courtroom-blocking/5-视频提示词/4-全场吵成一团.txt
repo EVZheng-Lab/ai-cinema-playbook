@@ -1,0 +1,65 @@
+﻿全场吵成一团
+时长：13 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/被告.png
+图2（Picture 2）：1-人物图/原告老画家.png
+图3（Picture 3）：1-人物图/男律师（原告方）.png
+图4（Picture 4）：1-人物图/陪审员.png
+图5（Picture 5）：1-人物图/法官.png
+图6（Picture 6）：3-站位图/2-女律师站到证人面前.png
+
+【中文分镜，给人看的】
+镜一　1秒全景，固定机位，和站位图同一个画面。所有人都在自己的位置上，一动不动，没人说话。
+
+镜二　切到：从原告的位置越过过道看过去，她的白发和紫色披肩虚在画面右侧前景。被告在画面左侧猛地从椅子上站起来，椅子向后滑开，朝前方的证人大喊。
+被告：「He's lying!」（他在撒谎！）喊完他闭上嘴，大口喘气。
+
+镜三　切到：越过过道，被告站着的肩膀虚在画面左侧前景。画面右侧清晰的是原告，她从右前桌的椅子上半站起来，伸手朝画面左侧直指着他。
+原告：「You stole my painting!」（是你偷了我的画！）说完她闭上嘴，手仍指着。
+
+镜四　切到：中近景。男律师在画面左侧站着，原告在画面右侧站着。他们俩一并的朝向右侧画外。男律师身体转向画面右边位于画外的被告，手往下一压。
+男律师：「Sit down!」（坐下！）说完他闭上嘴。
+
+镜五　切到：画面右侧墙边的陪审席，穿灰色和米色的陪审员们互相凑近，低声嘀咕，听不清词。前排最左边、离法官最近的红外套女陪审员侧身凑向旁边的男人，也就是朝画面右侧。
+陪审员：「So who's lying?」（到底谁在说谎？）说完她闭上嘴。
+
+镜六　切到：仰拍法官席。法官在画面中央，木槌重重敲两下，扫视全场。
+法官：「Order! Order!」（安静！安静！）全场安静下来。他闭上嘴，握着木槌不动。
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the young male defendant with short brown hair in an orange shirt shown in <Picture 1>.
+<Subject 2> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 2>.
+<Subject 3> is the bald male lawyer with glasses in a light grey suit shown in <Picture 3>.
+<Subject 4> is the Asian female juror with black shoulder-length hair, black-framed glasses and a red jacket shown in <Picture 4>.
+<Subject 5> is the elderly Black male judge with short white hair in a black robe shown in <Picture 5>.
+<Subject 6> is the courtroom shown in <Picture 6>.
+<Picture 6> also defines where everyone is: the judge high at the bench in the center back; the red-haired clerk in green at the desk on the left; the blond witness in yellow in the witness box just right of the bench; seven jurors in two rows in the jury box along the right wall, the one with glasses at the left end of the front row; the woman lawyer in navy standing in front of the witness box, a little to the left of the witness, facing him, her chair empty; the defendant in orange alone at the left front table next to the aisle; the plaintiff in purple next to the aisle and the bald lawyer in grey at the right front table. It is only a map of positions: each shot uses its own camera position described below.
+
+summary:
+[reference generation] The target video shows a heated moment of a courtroom trial in <Subject 6>, cutting between the people in the room while everyone keeps the position defined in <Picture 6>. It has 6 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.
+<Subject 4>: fully_preserved - identity, hair and outfit directly from <Picture 4>.
+<Subject 5>: fully_preserved - identity, hair and outfit directly from <Picture 5>.
+<Subject 6>: fully_preserved - room layout, furniture and materials directly from <Picture 6>.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 6>. Everyone is in the exact place shown in <Picture 6> and all of them hold completely still, silent, lips closed. This lasts one second and only shows who is where.
+[Shot 2] At 00:01.000, the shot cuts to an external over-the-shoulder shot, Medium Shot, Static Shot, across the center aisle, from where <Subject 2> sits. The white hair and purple shoulder of <Subject 2> are softly out of focus in the right foreground. On the left side of the frame, <Subject 1> springs up from his chair at the left front table, his chair sliding back, and shouts straight ahead toward the witness in the background. <Subject 1> (S1), in a raw, strained tenor voice, shouting, says: <d>[English] He's lying!</d> He closes his lips, breathing hard.
+[Shot 3] At 00:03.000, the shot cuts to an external over-the-shoulder shot, Medium Shot, Static Shot, across the center aisle. The shoulder of <Subject 1>, standing, is softly out of focus in the left foreground. In sharp focus on the right side of the frame, <Subject 2> half rises from her chair at the right front table and points her finger toward the left side of the frame, straight at him. <Subject 2> (S2), in a thin, hoarse elderly voice, shouting, voice breaking, says: <d>[English] You stole my painting!</d> She closes her lips and keeps pointing.
+[Shot 4] At 00:05.400, the shot cuts to a Medium Close-up, Static Shot. On the left side of the frame, <Subject 3> stands at the right front table, and on the right side of the frame <Subject 2> stands, silent with her lips closed. Both face the same way, toward the right side of the frame, off-screen. <Subject 3> turns his body toward the defendant, who is off-screen to the right of the frame, and jabs a hand downward. <Subject 3> (S3), in a loud, rough baritone voice, clipped, shouting, says: <d>[English] Sit down!</d> He closes his lips.
+[Shot 5] At 00:07.200, the shot cuts to a Medium Shot, Static Shot of the jury box along the right wall. The jurors in grey and beige lean toward each other and murmur without words. At the left end of the front row, nearest the judge, <Subject 4> leans toward the man next to her, toward the right side of the frame. <Subject 4> (S4), in a hushed, quick alto whisper, whispering, says: <d>[English] So who's lying?</d> She closes her lips.
+[Shot 6] At 00:09.600, the shot cuts to a Medium Shot, Static Shot, a low angle looking up at the bench. In the center of the frame <Subject 5> brings a wooden gavel down hard twice and looks out over the whole room. <Subject 5> (S5), in a deep, slow bass voice, commanding, over the noise, says: <d>[English] Order! Order!</d> The room falls silent. He closes his lips and holds the gavel still.
+
+overall_soundscape:
+Courtroom room tone, chairs scraping, rising wordless murmur from the room, two hard gavel knocks, then sudden silence.
+
+non_diegetic_music:
+N/A

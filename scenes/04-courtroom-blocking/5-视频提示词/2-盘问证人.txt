@@ -1,0 +1,54 @@
+﻿盘问证人
+时长：14 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/女律师（被告方）.png
+图2（Picture 2）：1-人物图/证人.png
+图3（Picture 3）：1-人物图/原告老画家.png
+图4（Picture 4）：3-站位图/2-女律师站到证人面前.png
+
+【中文分镜，给人看的】
+镜一　1秒全景，固定机位，和站位图同一个画面。所有人都在自己的位置上，一动不动，没人说话。
+
+镜二　切到：越过证人的肩膀拍，固定机位。证人的后脑和肩膀虚在画面右侧前景。女律师在画面左侧，镜头一开始她还在往前走，承接上一镜走向证人的动作：再向前走一到两步，在证人面前站定，不是一上来就站着不动。站定后，她低头朝画面右侧看着他的眼睛。她身后虚着：画面左侧是独自坐在桌前的被告，她和证人肩膀之间是坐在桌前的红发书记员，身后是高窗。窗下和空地上没有人。女律师站定后轻声、不紧不慢地说：「How far away were you that night?」（那天夜里，你离他多远？）说完闭上嘴。
+
+镜三　切到：越过女律师的肩膀拍，固定机位。她站着，后脑和肩膀虚在画面左侧前景。证人坐在画面右侧，坐得很直，抬头朝画面左侧看着她的眼睛。证人说话稍快，很有把握：「Across the street. Fifty yards.」（隔一条街，五十码。）说完闭上嘴，继续盯着她。
+
+镜四　切到：女律师单人近景，站着，低头朝画面右侧看着画外的证人。背景和镜二一样，虚化的同样几个人。她缓慢、带着怀疑地说：「At eleven at night, you could see his face?」（夜里十一点，你看清了他的脸？）说完闭上嘴等着。
+
+镜五　切到：证人单人近景，坐得很直，抬头朝画面左侧看着画外的律师。他微微抬了抬下巴，说得太快：「Clearly. There was moonlight.」（看清了。有月光。）说完闭上嘴。
+
+镜六　切到：隔着中间过道拍的老画家近景，她坐在画面右侧的原告桌前。她完全不看证人，朝画面左侧越过镜头瞪着被告，咬着牙，很笃定。她身后虚着旁边的光头灰衣律师和深色木墙。她没说话，嘴唇闭着。
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 1>.
+<Subject 2> is the young blond male witness in a yellow sweater shown in <Picture 2>.
+<Subject 3> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 3>.
+<Subject 4> is the courtroom shown in <Picture 4>.
+<Picture 4> also defines where everyone is: the judge high at the bench in the center back; the red-haired clerk in green at the desk on the left; the blond witness in yellow in the witness box just right of the bench; seven jurors in two rows in the jury box along the right wall, the one with glasses at the left end of the front row; the woman lawyer in navy standing in front of the witness box, a little to the left of the witness, facing him, her chair empty; the defendant in orange alone at the left front table next to the aisle; the plaintiff in purple next to the aisle and the bald lawyer in grey at the right front table. It is only a map of positions: each shot uses its own camera position described below.
+
+summary:
+[reference generation] An American courtroom trial in <Subject 4>. The woman lawyer questions the witness. It has 6 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.
+<Subject 4>: fully_preserved - room layout, furniture and materials directly from <Picture 4>.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 4>. Everyone is in the exact place shown in <Picture 4> and all of them hold completely still, silent, lips closed. This lasts one second and only shows who is where.
+[Shot 2] At 00:01.000, the shot cuts to an external over-the-shoulder shot, Medium Close-up, Static Shot. The back of the head and shoulder of <Subject 2> are softly out of focus in the right foreground. In sharp focus on the left side of the frame, <Subject 1> is still walking in from the previous shot: she takes one or two more steps toward the witness box, moving forward toward the camera and the right side of the frame, and comes to a stop in front of him. She does not stand still at the start of the shot. Once she has stopped, she looks down toward the right side of the frame into his eyes. Behind her, out of focus: on the left, the defendant in orange sits alone at the left front table; between her and the shoulder of <Subject 2>, the red-haired clerk in green sits at her desk with the tall windows behind her. The wall under the windows and the open floor are empty; no one sits or stands there. After she stops, <Subject 1> (S1), in a calm, low alto voice, crisp and unhurried, quietly, says: <d>[English] How far away were you that night?</d> She closes her lips.
+[Shot 3] At 00:04.000, the shot cuts to an external over-the-shoulder shot, Medium Close-up, Static Shot. The back of the head and shoulder of <Subject 1>, standing, are softly out of focus in the left foreground. In sharp focus on the right side of the frame, <Subject 2> sits upright in the witness box, looking up toward the left side of the frame into her eyes. <Subject 2> (S2), in a light tenor voice, a little too quick, confidently, says: <d>[English] Across the street. Fifty yards.</d> He closes his lips and holds her gaze.
+[Shot 4] At 00:06.400, the shot cuts to a single-subject Close-up, Static Shot. <Subject 1> alone is in the frame, standing, looking down toward the right side of the frame at the witness, who is out of frame. Behind her is the same softly blurred background as in [Shot 2], with the same people and no one else. <Subject 1> (S1), slowly, doubting, says: <d>[English] At eleven at night, you could see his face?</d> She closes her lips and waits.
+[Shot 5] At 00:09.600, the shot cuts to a single-subject Close-up, Static Shot. <Subject 2> alone is in the frame, sitting upright in the witness box, looking up toward the left side of the frame at the lawyer, who is out of frame. He lifts his chin slightly. <Subject 2> (S2), too quickly, says: <d>[English] Clearly. There was moonlight.</d> He closes his lips.
+[Shot 6] At 00:11.800, the shot cuts to a Close-up, Static Shot, seen from across the center aisle. <Subject 3> sits at the right front table on the right side of the frame. She does not look at the witness at all. She stares toward the left side of the frame, past the camera, at the defendant, her jaw tight, certain. Behind her, out of focus, are only the bald lawyer in grey beside her and the dark panelled wall. She does not speak; her lips stay closed.
+
+overall_soundscape:
+Quiet courtroom room tone, near silence. Soft, brief footsteps of the woman lawyer at the start of [Shot 2].
+
+non_diegetic_music:
+N/A

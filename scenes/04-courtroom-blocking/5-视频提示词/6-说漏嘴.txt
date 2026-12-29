@@ -1,0 +1,44 @@
+﻿说漏嘴
+时长：15 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/证人.png
+图2（Picture 2）：1-人物图/原告老画家.png
+图3（Picture 3）：3-站位图/2-女律师站到证人面前.png
+
+【中文分镜，给人看的】
+[Shot 1] 1 秒全景，固定机位，和站位图同一个画面。所有人都在自己的位置上，一动不动，没人说话。
+[Shot 2] 00:01.000 切到：证人近景，在画面右边，左边缘是女律师虚焦的肩膀。他往前探身，急得冒汗，朝左看，越说越快。
+证人："I know what I saw! He cut it out of the frame,"（我真的看见了！他把画从画框里割下来，）
+[Shot 3] 00:04.600 切到：切到老画家近景，证人的后半句还在画外：“卷起来就跑！”她还瞪着被告。忽然她不动了，停两秒，只有眼睛在动。然后慢慢把头从被告那边转开，朝法庭前面的证人看过去，这才开口。
+原告："Cut out? I only told that to the police."（割下来？这件事，我只告诉过警察。）
+[Shot 4] 00:12.000 切到：从老画家肩膀后面看出去，她的白发和肩膀虚在画面右边。正中间是证人，张着嘴，说不出话。法官、书记员、女律师、被告、陪审员都在原来的位置，所有人都转头看着他。
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the young blond male witness in a yellow sweater shown in <Picture 1>.
+<Subject 2> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 2>.
+<Subject 3> is the courtroom shown in <Picture 3>.
+<Picture 3> also defines where everyone is: the judge high at the bench in the center back; the red-haired clerk in green at the desk on the left; the blond witness in yellow in the witness box just right of the bench; seven jurors in two rows in the jury box along the right wall, the one with glasses at the left end of the front row; the woman lawyer in navy standing in front of the witness box, a little to the left of the witness, facing him, her chair empty; the defendant in orange alone at the left front table next to the aisle; the plaintiff in purple next to the aisle and the bald lawyer in grey at the right front table. It is only a map of positions: each shot uses its own camera position described below.
+
+summary:
+[reference generation] The target video shows a heated moment of a courtroom trial in <Subject 3>, cutting between the people in the room while everyone keeps the position defined in <Picture 3>. It has 4 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - room layout, furniture and materials directly from <Picture 3>.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 3>. Everyone is in the exact place shown in <Picture 3> and all of them hold completely still, silent, lips closed. This lasts one second and only shows who is where.
+[Shot 2] At 00:01.000, the shot cuts to an external over-the-shoulder shot, Close-up, Static Shot. The shoulder of the woman lawyer in navy is softly out of focus at the left edge of the frame. In sharp focus on the right side of the frame, <Subject 1> leans forward over the ledge of the witness box, sweating, pale window light full on his face, looking toward the left side of the frame, talking faster and faster. <Subject 1> (S1), in a light tenor voice, a little too quick, desperate, speeding up, says: <d>[English] I know what I saw! He cut it out of the frame,</d> The line continues seamlessly across the cut.
+[Shot 3] At 00:04.600, the shot cuts to a Close-up, Static Shot, seen from across the center aisle. <Subject 2> sits at the right front table on the right side of the frame, still glaring past the camera at the defendant, the same narrow bar of pale light across her eyes. The bald lawyer in grey is out of focus behind her. <Subject 1> (S1) continues off-screen, <d>[English] rolled it up and ran!</d> while <Subject 2>'s lips remain completely closed. His voice stops. Her glare stops. For two full seconds only her eyes move. Then she slowly turns her head away from the defendant, toward the far left side of the frame, toward the witness at the front of the room, and only then speaks. <Subject 2> (S2), in a thin, hoarse elderly voice, almost to herself, says: <d>[English] Cut out? I only told that to the police.</d> She closes her lips and does not look away.
+[Shot 4] At 00:12.000, the shot cuts to a Wide Shot, Static Shot, from just behind <Subject 2>, facing the judge's bench. The white hair and purple shoulder of <Subject 2> are large and softly out of focus in the right foreground. In sharp focus beyond her, in the center of the frame, <Subject 1> sits in the witness box with his mouth slightly open and says nothing. Everyone is in the same place as in <Picture 3>: the judge above, the red-haired clerk on the left, the woman lawyer in navy standing in front of him, the defendant in orange at the left front table, the jurors along the right wall. All of them have turned their heads toward <Subject 1>. No one speaks.
+
+overall_soundscape:
+Courtroom room tone, a faint rustle of paper.
+
+non_diegetic_music:
+N/A

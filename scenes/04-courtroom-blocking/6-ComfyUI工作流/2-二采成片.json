@@ -1,0 +1,2668 @@
+{
+ "last_node_id": 342,
+ "last_link_id": 35,
+ "nodes": [
+  {
+   "id": 115,
+   "type": "ResolutionSelector",
+   "pos": [
+    440,
+    720
+   ],
+   "size": [
+    500,
+    160
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "aspect_ratio",
+     "localized_name": "宽高比",
+     "name": "aspect_ratio",
+     "type": "COMBO",
+     "widget": {
+      "name": "aspect_ratio"
+     },
+     "link": null
+    },
+    {
+     "label": "megapixels",
+     "localized_name": "百万像素",
+     "name": "megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "megapixels"
+     },
+     "link": null
+    },
+    {
+     "label": "multiple",
+     "localized_name": "倍数",
+     "name": "multiple",
+     "type": "INT",
+     "widget": {
+      "name": "multiple"
+     },
+     "link": null
+    },
+    {
+     "label": "preview",
+     "localized_name": "预览",
+     "name": "preview",
+     "shape": 7,
+     "type": "RESOLUTION_PREVIEW",
+     "widget": {
+      "name": "preview"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "width",
+     "localized_name": "宽度",
+     "name": "width",
+     "type": "INT",
+     "links": [
+      3
+     ]
+    },
+    {
+     "label": "height",
+     "localized_name": "高度",
+     "name": "height",
+     "type": "INT",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "title": "画幅和大小（一采 0.4MP）",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "ResolutionSelector"
+   },
+   "widgets_values": [
+    "16:9 (Widescreen)",
+    0.4,
+    32
+   ],
+   "widgets_values_named": {
+    "aspect_ratio": "16:9 (Widescreen)",
+    "megapixels": 0.4,
+    "multiple": 32
+   }
+  },
+  {
+   "id": 119,
+   "type": "VAELoader",
+   "pos": [
+    0,
+    1010
+   ],
+   "size": [
+    380,
+    60
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "vae_name",
+     "localized_name": "vae名称",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "VAE",
+     "localized_name": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      7,
+      33
+     ]
+    }
+   ],
+   "title": "视频 VAE",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "minimax_h3_video_vae_fp16.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_video_vae_fp16.safetensors"
+   }
+  },
+  {
+   "id": 120,
+   "type": "VAELoader",
+   "pos": [
+    0,
+    1120
+   ],
+   "size": [
+    380,
+    60
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "vae_name",
+     "localized_name": "vae名称",
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "VAE",
+     "localized_name": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      8,
+      35
+     ]
+    }
+   ],
+   "title": "音频 VAE",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "minimax_h3_audio_vae_fp32.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+   }
+  },
+  {
+   "id": 123,
+   "type": "KSamplerSelect",
+   "pos": [
+    2160,
+    100
+   ],
+   "size": [
+    400,
+    60
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "sampler_name",
+     "localized_name": "采样器名称",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SAMPLER",
+     "localized_name": "采样器",
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "title": "采样器",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "KSamplerSelect"
+   },
+   "widgets_values": [
+    "euler"
+   ],
+   "widgets_values_named": {
+    "sampler_name": "euler"
+   }
+  },
+  {
+   "id": 127,
+   "type": "UNETLoader",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    380,
+    90
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "unet_name",
+     "localized_name": "UNet名称",
+     "name": "unet_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "unet_name"
+     },
+     "link": null
+    },
+    {
+     "label": "weight_dtype",
+     "localized_name": "数据类型",
+     "name": "weight_dtype",
+     "type": "COMBO",
+     "widget": {
+      "name": "weight_dtype"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      13
+     ]
+    }
+   ],
+   "title": "主模型",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "minimax_h3_ref2va_pruned_bf16.safetensors",
+    "default"
+   ],
+   "widgets_values_named": {
+    "unet_name": "minimax_h3_ref2va_pruned_bf16.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  {
+   "id": 128,
+   "type": "CLIPLoader",
+   "pos": [
+    0,
+    850
+   ],
+   "size": [
+    380,
+    110
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "clip_name",
+     "localized_name": "CLIP名称",
+     "name": "clip_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "clip_name"
+     },
+     "link": null
+    },
+    {
+     "label": "type",
+     "localized_name": "类型",
+     "name": "type",
+     "type": "COMBO",
+     "widget": {
+      "name": "type"
+     },
+     "link": null
+    },
+    {
+     "label": "device",
+     "localized_name": "设备",
+     "name": "device",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "CLIP",
+     "localized_name": "CLIP",
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "title": "文本编码器",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+    "minimax",
+    "default"
+   ],
+   "widgets_values_named": {
+    "clip_name": "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+    "type": "minimax",
+    "device": "default"
+   }
+  },
+  {
+   "id": 129,
+   "type": "RandomNoise",
+   "pos": [
+    440,
+    930
+   ],
+   "size": [
+    500,
+    90
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "noise_seed",
+     "localized_name": "噪波随机种",
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "NOISE",
+     "localized_name": "噪波",
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      20
+     ]
+    }
+   ],
+   "title": "种子",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    20261226,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "noise_seed": 20261226,
+    "control_after_generate": "fixed"
+   }
+  },
+  {
+   "id": 131,
+   "type": "ComfyMathExpression",
+   "pos": [
+    440,
+    1070
+   ],
+   "size": [
+    500,
+    150
+   ],
+   "flags": {},
+   "order": 19,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "values.a",
+     "localized_name": "a",
+     "name": "values.a",
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": 1
+    },
+    {
+     "label": "values.b",
+     "localized_name": "b",
+     "name": "values.b",
+     "shape": 7,
+     "type": "FLOAT,INT,BOOLEAN",
+     "link": null
+    },
+    {
+     "label": "expression",
+     "localized_name": "表达式",
+     "name": "expression",
+     "type": "STRING",
+     "widget": {
+      "name": "expression"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "localized_name": "浮点",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": null
+    },
+    {
+     "label": "INT",
+     "localized_name": "整数",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      5
+     ]
+    },
+    {
+     "label": "BOOL",
+     "localized_name": "布尔值",
+     "name": "BOOL",
+     "type": "BOOLEAN",
+     "links": null
+    }
+   ],
+   "title": "秒数换算成帧数",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "ComfyMathExpression"
+   },
+   "widgets_values": [
+    "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+   ],
+   "widgets_values_named": {
+    "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+   }
+  },
+  {
+   "id": 132,
+   "type": "PrimitiveFloat",
+   "pos": [
+    440,
+    610
+   ],
+   "size": [
+    500,
+    60
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "value",
+     "localized_name": "值",
+     "name": "value",
+     "type": "FLOAT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "FLOAT",
+     "localized_name": "浮点",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "title": "时长（秒）",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "PrimitiveFloat"
+   },
+   "widgets_values": [
+    14
+   ],
+   "widgets_values_named": {
+    "value": 14
+   }
+  },
+  {
+   "id": 136,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    1000,
+    790
+   ],
+   "size": [
+    650,
+    420
+   ],
+   "flags": {},
+   "order": 23,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "clip",
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 6
+    },
+    {
+     "label": "vae",
+     "localized_name": "vae",
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 7
+    },
+    {
+     "label": "audio_vae",
+     "localized_name": "audio_vae",
+     "name": "audio_vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 8
+    },
+    {
+     "label": "ref_images.ref_image_0",
+     "localized_name": "ref_image_0",
+     "name": "ref_images.ref_image_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 9
+    },
+    {
+     "localized_name": "ref_image_1",
+     "name": "ref_images.ref_image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 10
+    },
+    {
+     "localized_name": "ref_image_2",
+     "name": "ref_images.ref_image_2",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 11
+    },
+    {
+     "localized_name": "ref_image_3",
+     "name": "ref_images.ref_image_3",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 12
+    },
+    {
+     "localized_name": "ref_image_4",
+     "name": "ref_images.ref_image_4",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "ref_videos.ref_video_0",
+     "localized_name": "ref_video_0",
+     "name": "ref_videos.ref_video_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "ref_video_audios.ref_video_audio_0",
+     "localized_name": "ref_video_audio_0",
+     "name": "ref_video_audios.ref_video_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "label": "ref_audios.ref_audio_0",
+     "localized_name": "ref_audio_0",
+     "name": "ref_audios.ref_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "label": "prompt",
+     "localized_name": "提示词",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 2
+    },
+    {
+     "label": "width",
+     "localized_name": "宽度",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": 3
+    },
+    {
+     "label": "height",
+     "localized_name": "高度",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": 4
+    },
+    {
+     "label": "length",
+     "localized_name": "长度",
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": 5
+    },
+    {
+     "label": "ref_image_size",
+     "localized_name": "参考图像尺寸",
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "positive",
+     "localized_name": "正向",
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      26
+     ]
+    },
+    {
+     "label": "LATENT",
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": null
+    }
+   ],
+   "title": "H3 参考生视频",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "",
+    1344,
+    768,
+    124,
+    "match"
+   ],
+   "widgets_values_named": {
+    "prompt": "",
+    "width": 1344,
+    "height": 768,
+    "length": 124,
+    "ref_image_size": "match"
+   }
+  },
+  {
+   "id": 138,
+   "type": "PrimitiveStringMultiline",
+   "pos": [
+    440,
+    0
+   ],
+   "size": [
+    500,
+    560
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "value",
+     "localized_name": "值",
+     "name": "value",
+     "type": "STRING",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "STRING",
+     "localized_name": "字符串",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "title": "提示词",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "PrimitiveStringMultiline"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 1>.\n<Subject 2> is the elderly Black male judge with short white hair in a black robe shown in <Picture 2>.\n<Subject 3> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 3>.\n<Subject 4> is the courtroom shown in <Picture 4>.\n<Picture 4> defines where everyone sits: the judge high at the bench in the center back, the red-haired clerk in green at the desk on the left, the blond witness in yellow in the witness box just right of the bench, seven jurors in two rows in the jury box along the right wall, the woman lawyer in navy and the defendant in orange at the left front table with the defendant next to the aisle, the plaintiff in purple and the bald lawyer in grey at the right front table with the plaintiff next to the aisle.\n\nsummary:\n[reference generation] An American courtroom trial in <Subject 4>. The woman lawyer stands, asks the judge for permission, and walks to the witness, seen from beside the plaintiff. It has 4 shots.\n\nretention_analysis:\n<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.\n<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.\n<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.\n<Subject 4>: fully_preserved - room layout, furniture and materials directly from <Picture 4>.\n\ndetailed_description:\nRealistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.\nEach character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed. <Subject 1> is the only person who stands up or walks; everyone else stays seated in the same seat in every shot.\n[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 4>. For the first full second, everyone sits in their exact place and all of them hold completely still, silent, lips closed. Only then <Subject 1> rises from her chair at the left front table and stays standing at her place, her head raised toward the judge. <Subject 1> (S1), in a calm, low alto voice, crisp and unhurried, says: <d>[English] Your Honor,</d> The line continues seamlessly across the cut.\n[Shot 2] At 00:03.200, the shot cuts to a Medium Shot, Static Shot, of <Subject 1> alone, seen from the front. She stands behind her table, looking up toward the right side of the frame at the judge, who is not visible. Behind her, out of focus, are a low wooden rail, dark wooden public benches with a few people, and the tall blinded windows. <Subject 1> (S1), politely and steadily, says: <d>[English] may I approach the witness?</d> She closes her lips and waits.\n[Shot 3] At 00:05.800, the shot cuts to a Close-up, Static Shot, of <Subject 2> alone at his high bench, on the right side of the frame, looking down toward the lower left side of the frame at the lawyer, who is not visible. He considers her for a moment and gives one small nod. <Subject 2> (S2), in a deep, slow bass voice, says: <d>[English] You may.</d> He closes his lips.\n[Shot 4] At 00:07.800, the shot cuts to an external over-the-shoulder shot, Medium Wide Shot, Pan Right, one continuous move. The camera is at the right front table, at seated eye level, just behind the right shoulder of <Subject 3>. It first faces the window wall on the left side of the room: the back of the white hair and the purple shoulder of <Subject 3>, seated, are large, dark and softly out of focus in the right foreground, and beyond her, across the center aisle, the left front table with the seated defendant in orange stands against the bright blinded windows. In focus there, <Subject 1> leaves her place, passes behind the back of the defendant's chair, comes into the open center aisle and walks along it toward the front of the room, from left to right in the frame. She walks around the tables, never through them. The camera stays at the shoulder of <Subject 3> and slowly pans right to follow her, until the judge's bench and the witness box come into view and she stops in front of the blond witness in yellow, a little to his left, facing him. Her own chair is now empty. <Subject 3> never stands up and never walks; her blurred shoulder stays at the edge of the frame. No one speaks; all lips stay closed.\n\noverall_soundscape:\nQuiet courtroom room tone, a chair sliding back, then only slow, even footsteps on a stone floor.\n\nnon_diegetic_music:\nN/A"
+   ],
+   "widgets_values_named": {
+    "value": "subject_definitions:\n<Subject 1> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 1>.\n<Subject 2> is the elderly Black male judge with short white hair in a black robe shown in <Picture 2>.\n<Subject 3> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 3>.\n<Subject 4> is the courtroom shown in <Picture 4>.\n<Picture 4> defines where everyone sits: the judge high at the bench in the center back, the red-haired clerk in green at the desk on the left, the blond witness in yellow in the witness box just right of the bench, seven jurors in two rows in the jury box along the right wall, the woman lawyer in navy and the defendant in orange at the left front table with the defendant next to the aisle, the plaintiff in purple and the bald lawyer in grey at the right front table with the plaintiff next to the aisle.\n\nsummary:\n[reference generation] An American courtroom trial in <Subject 4>. The woman lawyer stands, asks the judge for permission, and walks to the witness, seen from beside the plaintiff. It has 4 shots.\n\nretention_analysis:\n<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.\n<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.\n<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.\n<Subject 4>: fully_preserved - room layout, furniture and materials directly from <Picture 4>.\n\ndetailed_description:\nRealistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.\nEach character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed. <Subject 1> is the only person who stands up or walks; everyone else stays seated in the same seat in every shot.\n[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 4>. For the first full second, everyone sits in their exact place and all of them hold completely still, silent, lips closed. Only then <Subject 1> rises from her chair at the left front table and stays standing at her place, her head raised toward the judge. <Subject 1> (S1), in a calm, low alto voice, crisp and unhurried, says: <d>[English] Your Honor,</d> The line continues seamlessly across the cut.\n[Shot 2] At 00:03.200, the shot cuts to a Medium Shot, Static Shot, of <Subject 1> alone, seen from the front. She stands behind her table, looking up toward the right side of the frame at the judge, who is not visible. Behind her, out of focus, are a low wooden rail, dark wooden public benches with a few people, and the tall blinded windows. <Subject 1> (S1), politely and steadily, says: <d>[English] may I approach the witness?</d> She closes her lips and waits.\n[Shot 3] At 00:05.800, the shot cuts to a Close-up, Static Shot, of <Subject 2> alone at his high bench, on the right side of the frame, looking down toward the lower left side of the frame at the lawyer, who is not visible. He considers her for a moment and gives one small nod. <Subject 2> (S2), in a deep, slow bass voice, says: <d>[English] You may.</d> He closes his lips.\n[Shot 4] At 00:07.800, the shot cuts to an external over-the-shoulder shot, Medium Wide Shot, Pan Right, one continuous move. The camera is at the right front table, at seated eye level, just behind the right shoulder of <Subject 3>. It first faces the window wall on the left side of the room: the back of the white hair and the purple shoulder of <Subject 3>, seated, are large, dark and softly out of focus in the right foreground, and beyond her, across the center aisle, the left front table with the seated defendant in orange stands against the bright blinded windows. In focus there, <Subject 1> leaves her place, passes behind the back of the defendant's chair, comes into the open center aisle and walks along it toward the front of the room, from left to right in the frame. She walks around the tables, never through them. The camera stays at the shoulder of <Subject 3> and slowly pans right to follow her, until the judge's bench and the witness box come into view and she stops in front of the blond witness in yellow, a little to his left, facing him. Her own chair is now empty. <Subject 3> never stands up and never walks; her blurred shoulder stays at the edge of the frame. No one speaks; all lips stay closed.\n\noverall_soundscape:\nQuiet courtroom room tone, a chair sliding back, then only slow, even footsteps on a stone floor.\n\nnon_diegetic_music:\nN/A"
+   }
+  },
+  {
+   "id": 140,
+   "type": "LoadImage",
+   "pos": [
+    1000,
+    0
+   ],
+   "size": [
+    310,
+    330
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "image",
+     "localized_name": "图像",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "localized_name": "选择文件上传",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      9
+     ]
+    },
+    {
+     "label": "MASK",
+     "localized_name": "遮罩",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
+    }
+   ],
+   "title": "图1：女律师",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "女律师（被告方）.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "女律师（被告方）.png",
+    "upload": "image"
+   }
+  },
+  {
+   "id": 141,
+   "type": "LoadImage",
+   "pos": [
+    1340,
+    0
+   ],
+   "size": [
+    310,
+    330
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "image",
+     "localized_name": "图像",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "localized_name": "选择文件上传",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      10
+     ]
+    },
+    {
+     "label": "MASK",
+     "localized_name": "遮罩",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
+    }
+   ],
+   "title": "图2：法官",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "法官.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "法官.png",
+    "upload": "image"
+   }
+  },
+  {
+   "id": 142,
+   "type": "LoadImage",
+   "pos": [
+    1000,
+    390
+   ],
+   "size": [
+    310,
+    330
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "image",
+     "localized_name": "图像",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "localized_name": "选择文件上传",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      11
+     ]
+    },
+    {
+     "label": "MASK",
+     "localized_name": "遮罩",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
+    }
+   ],
+   "title": "图3：原告老画家",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "原告老画家.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "原告老画家.png",
+    "upload": "image"
+   }
+  },
+  {
+   "id": 143,
+   "type": "LoadImage",
+   "pos": [
+    1340,
+    390
+   ],
+   "size": [
+    310,
+    330
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "image",
+     "localized_name": "图像",
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "label": "upload",
+     "localized_name": "选择文件上传",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      12
+     ]
+    },
+    {
+     "label": "MASK",
+     "localized_name": "遮罩",
+     "name": "MASK",
+     "type": "MASK",
+     "links": null
+    }
+   ],
+   "title": "图4：站位图",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "1-开场-全员坐着.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "1-开场-全员坐着.png",
+    "upload": "image"
+   }
+  },
+  {
+   "id": 201,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    0,
+    140
+   ],
+   "size": [
+    380,
+    90
+   ],
+   "flags": {},
+   "order": 18,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "模型",
+     "name": "model",
+     "type": "MODEL",
+     "link": 13
+    },
+    {
+     "label": "lora_name",
+     "localized_name": "LoRA名称",
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "label": "strength_model",
+     "localized_name": "模型强度",
+     "name": "strength_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_model"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      14
+     ]
+    }
+   ],
+   "title": "8 步加速 LoRA",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoraLoaderModelOnly"
+   },
+   "widgets_values": [
+    "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+    1
+   ],
+   "widgets_values_named": {
+    "lora_name": "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+    "strength_model": 1
+   }
+  },
+  {
+   "id": 202,
+   "type": "PathchSageAttentionKJ",
+   "pos": [
+    0,
+    280
+   ],
+   "size": [
+    380,
+    90
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 14
+    },
+    {
+     "label": "sage_attention",
+     "localized_name": "sage_attention",
+     "name": "sage_attention",
+     "type": "COMBO",
+     "widget": {
+      "name": "sage_attention"
+     },
+     "link": null
+    },
+    {
+     "label": "allow_compile",
+     "localized_name": "allow_compile",
+     "name": "allow_compile",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "allow_compile"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      15
+     ]
+    }
+   ],
+   "title": "Sage 加速",
+   "properties": {
+    "Node name for S&R": "PathchSageAttentionKJ"
+   },
+   "widgets_values": [
+    "auto",
+    false
+   ],
+   "widgets_values_named": {
+    "sage_attention": "auto",
+    "allow_compile": false
+   }
+  },
+  {
+   "id": 203,
+   "type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+   "pos": [
+    0,
+    420
+   ],
+   "size": [
+    380,
+    40
+   ],
+   "flags": {},
+   "order": 25,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "title": "H3 省显存 Sage",
+   "properties": {
+    "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch"
+   }
+  },
+  {
+   "id": 206,
+   "type": "MiniMaxH3SigmaShift",
+   "pos": [
+    0,
+    510
+   ],
+   "size": [
+    380,
+    90
+   ],
+   "flags": {},
+   "order": 26,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 16
+    },
+    {
+     "label": "shift_video",
+     "localized_name": "视频偏移",
+     "name": "shift_video",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_video"
+     },
+     "link": null
+    },
+    {
+     "label": "shift_audio",
+     "localized_name": "音频偏移",
+     "name": "shift_audio",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_audio"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      27
+     ]
+    }
+   ],
+   "title": "Sigma Shift",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "MiniMaxH3SigmaShift"
+   },
+   "widgets_values": [
+    6,
+    3
+   ],
+   "widgets_values_named": {
+    "shift_video": 6,
+    "shift_audio": 3
+   }
+  },
+  {
+   "id": 211,
+   "type": "MinimaxH3LatentUpscalerNode2D",
+   "pos": [
+    1700,
+    480
+   ],
+   "size": [
+    400,
+    260
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "latent",
+     "localized_name": "latent",
+     "name": "latent",
+     "type": "*",
+     "link": 17
+    },
+    {
+     "label": "model_name",
+     "localized_name": "model_name",
+     "name": "model_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "model_name"
+     },
+     "link": null
+    },
+    {
+     "label": "mode",
+     "localized_name": "mode",
+     "name": "mode",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "megapixels",
+     "name": "mode.megapixels",
+     "type": "FLOAT",
+     "widget": {
+      "name": "mode.megapixels"
+     },
+     "link": null
+    },
+    {
+     "label": "sharpness",
+     "localized_name": "Sharpness",
+     "name": "sharpness",
+     "type": "INT",
+     "widget": {
+      "name": "sharpness"
+     },
+     "link": null
+    },
+    {
+     "label": "align",
+     "localized_name": "align",
+     "name": "align",
+     "type": "INT",
+     "widget": {
+      "name": "align"
+     },
+     "link": null
+    },
+    {
+     "label": "temporal_chunking",
+     "localized_name": "Temporal Chunking",
+     "name": "temporal_chunking",
+     "type": "COMFY_DYNAMICCOMBO_V3",
+     "widget": {
+      "name": "temporal_chunking"
+     },
+     "link": null
+    },
+    {
+     "label": "force_unload",
+     "localized_name": "force_unload",
+     "name": "force_unload",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "force_unload"
+     },
+     "link": null
+    },
+    {
+     "label": "device",
+     "localized_name": "device",
+     "name": "device",
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    },
+    {
+     "label": "precision",
+     "localized_name": "precision",
+     "name": "precision",
+     "type": "COMBO",
+     "widget": {
+      "name": "precision"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "latent",
+     "localized_name": "latent",
+     "name": "latent",
+     "type": "*",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "title": "潜空间放大到 2MP",
+   "properties": {
+    "aux_id": "LBH-123-AI/Comfyui_Minimax_h3_latent_Upscaler",
+    "ver": "f34cadb19f10fee7e36091b690cac39b4eb40573",
+    "Node name for S&R": "MinimaxH3LatentUpscalerNode2D"
+   },
+   "widgets_values": [
+    "minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors",
+    "megapixels",
+    2,
+    4,
+    32,
+    "single pass",
+    true,
+    "cuda",
+    "fp16"
+   ],
+   "widgets_values_named": {
+    "model_name": "minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors",
+    "mode": "megapixels",
+    "mode.megapixels": 2,
+    "sharpness": 4,
+    "align": 32,
+    "temporal_chunking": "single pass",
+    "force_unload": true,
+    "device": "cuda",
+    "precision": "fp16"
+   }
+  },
+  {
+   "id": 212,
+   "type": "LTXVConcatAVLatent",
+   "pos": [
+    1700,
+    790
+   ],
+   "size": [
+    400,
+    50
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "video_latent",
+     "localized_name": "video_latent",
+     "name": "video_latent",
+     "type": "LATENT",
+     "link": 18
+    },
+    {
+     "label": "audio_latent",
+     "localized_name": "audio_latent",
+     "name": "audio_latent",
+     "type": "LATENT",
+     "link": 19
+    }
+   ],
+   "outputs": [
+    {
+     "label": "latent",
+     "localized_name": "latent",
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      24
+     ]
+    }
+   ],
+   "title": "合并画面和声音",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LTXVConcatAVLatent"
+   }
+  },
+  {
+   "id": 220,
+   "type": "ManualSigmas",
+   "pos": [
+    2160,
+    210
+   ],
+   "size": [
+    400,
+    60
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "sigmas",
+     "localized_name": "sigmas",
+     "name": "sigmas",
+     "type": "STRING",
+     "widget": {
+      "name": "sigmas"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "SIGMAS",
+     "localized_name": "Sigmas",
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      23
+     ]
+    }
+   ],
+   "title": "二采步数：16 步",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "ManualSigmas"
+   },
+   "widgets_values": [
+    "0.9035, 0.8767, 0.8500, 0.8250, 0.8000, 0.7579, 0.7158, 0.6737, 0.6316, 0.5527, 0.4737, 0.3948, 0.3158, 0.2369, 0.1579, 0.0790, 0.0000"
+   ],
+   "widgets_values_named": {
+    "sigmas": "0.9035, 0.8767, 0.8500, 0.8250, 0.8000, 0.7579, 0.7158, 0.6737, 0.6316, 0.5527, 0.4737, 0.3948, 0.3158, 0.2369, 0.1579, 0.0790, 0.0000"
+   }
+  },
+  {
+   "id": 225,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    2160,
+    320
+   ],
+   "size": [
+    400,
+    110
+   ],
+   "flags": {},
+   "order": 29,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "noise",
+     "localized_name": "噪波",
+     "name": "noise",
+     "type": "NOISE",
+     "link": 20
+    },
+    {
+     "label": "guider",
+     "localized_name": "引导器",
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 21
+    },
+    {
+     "label": "sampler",
+     "localized_name": "采样器",
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 22
+    },
+    {
+     "label": "sigmas",
+     "localized_name": "西格玛",
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 23
+    },
+    {
+     "label": "latent_image",
+     "localized_name": "Latent图像",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 24
+    }
+   ],
+   "outputs": [
+    {
+     "label": "output",
+     "localized_name": "Latent",
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      32,
+      34
+     ]
+    },
+    {
+     "label": "denoised_output",
+     "localized_name": "降噪Latent",
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": null
+    }
+   ],
+   "title": "二采采样",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 226,
+   "type": "BasicGuider",
+   "pos": [
+    2160,
+    0
+   ],
+   "size": [
+    400,
+    50
+   ],
+   "flags": {},
+   "order": 28,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "模型",
+     "name": "model",
+     "type": "MODEL",
+     "link": 25
+    },
+    {
+     "label": "conditioning",
+     "localized_name": "条件",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 26
+    }
+   ],
+   "outputs": [
+    {
+     "label": "GUIDER",
+     "localized_name": "引导器",
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      21
+     ]
+    }
+   ],
+   "title": "引导",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 227,
+   "type": "MiniMaxH3ContextWindows",
+   "pos": [
+    0,
+    640
+   ],
+   "size": [
+    380,
+    154
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "model",
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 27
+    },
+    {
+     "label": "context_length",
+     "localized_name": "context_length",
+     "name": "context_length",
+     "type": "INT",
+     "widget": {
+      "name": "context_length"
+     },
+     "link": null
+    },
+    {
+     "label": "context_overlap",
+     "localized_name": "context_overlap",
+     "name": "context_overlap",
+     "type": "INT",
+     "widget": {
+      "name": "context_overlap"
+     },
+     "link": null
+    },
+    {
+     "label": "fuse_method",
+     "localized_name": "fuse_method",
+     "name": "fuse_method",
+     "type": "COMBO",
+     "widget": {
+      "name": "fuse_method"
+     },
+     "link": null
+    },
+    {
+     "label": "freenoise",
+     "localized_name": "freenoise",
+     "name": "freenoise",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "freenoise"
+     },
+     "link": null
+    },
+    {
+     "label": "split_conds_to_windows",
+     "localized_name": "split_conds_to_windows",
+     "name": "split_conds_to_windows",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "split_conds_to_windows"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MODEL",
+     "localized_name": "模型",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      25
+     ]
+    }
+   ],
+   "title": "分窗（2MP 必须开）",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "MiniMaxH3ContextWindows"
+   },
+   "widgets_values": [
+    124,
+    39,
+    "pyramid",
+    true,
+    false
+   ],
+   "widgets_values_named": {
+    "context_length": 124,
+    "context_overlap": 39,
+    "fuse_method": "pyramid",
+    "freenoise": true,
+    "split_conds_to_windows": false
+   }
+  },
+  {
+   "id": 301,
+   "type": "VHS_VideoCombine",
+   "pos": [
+    2620,
+    0
+   ],
+   "size": [
+    420,
+    560
+   ],
+   "flags": {},
+   "order": 32,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "images",
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 28
+    },
+    {
+     "label": "audio",
+     "localized_name": "audio",
+     "name": "audio",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": 29
+    },
+    {
+     "label": "meta_batch",
+     "localized_name": "meta_batch",
+     "name": "meta_batch",
+     "shape": 7,
+     "type": "VHS_BatchManager",
+     "link": null
+    },
+    {
+     "label": "vae",
+     "localized_name": "vae",
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": null
+    },
+    {
+     "label": "frame_rate",
+     "localized_name": "frame_rate",
+     "name": "frame_rate",
+     "type": "FLOAT",
+     "widget": {
+      "name": "frame_rate"
+     },
+     "link": null
+    },
+    {
+     "label": "loop_count",
+     "localized_name": "loop_count",
+     "name": "loop_count",
+     "type": "INT",
+     "widget": {
+      "name": "loop_count"
+     },
+     "link": null
+    },
+    {
+     "label": "filename_prefix",
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "label": "format",
+     "localized_name": "format",
+     "name": "format",
+     "type": "COMBO",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "label": "pingpong",
+     "localized_name": "pingpong",
+     "name": "pingpong",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "pingpong"
+     },
+     "link": null
+    },
+    {
+     "label": "save_output",
+     "localized_name": "save_output",
+     "name": "save_output",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "save_output"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "Filenames",
+     "localized_name": "Filenames",
+     "name": "Filenames",
+     "type": "VHS_FILENAMES",
+     "links": null
+    }
+   ],
+   "title": "二采成片",
+   "properties": {
+    "Node name for S&R": "VHS_VideoCombine"
+   },
+   "widgets_values": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "H3/courtroom_final",
+    "format": "video/h264-mp4",
+    "pix_fmt": "yuv420p",
+    "crf": 12,
+    "save_metadata": false,
+    "trim_to_audio": false,
+    "pingpong": false,
+    "save_output": true,
+    "videopreview": {
+     "hidden": false,
+     "paused": false,
+     "params": {}
+    }
+   },
+   "widgets_values_named": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "H3/courtroom_final",
+    "format": "video/h264-mp4",
+    "pix_fmt": "yuv420p",
+    "crf": 12,
+    "save_metadata": false,
+    "trim_to_audio": false,
+    "pingpong": false,
+    "save_output": true,
+    "videopreview": {
+     "hidden": false,
+     "paused": false,
+     "params": {}
+    }
+   }
+  },
+  {
+   "id": 330,
+   "type": "LoadLatent",
+   "pos": [
+    1700,
+    0
+   ],
+   "size": [
+    400,
+    60
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "latent",
+     "localized_name": "Latent",
+     "name": "latent",
+     "type": "COMBO",
+     "widget": {
+      "name": "latent"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "LATENT",
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      17
+     ]
+    }
+   ],
+   "title": "读一采的画面 latent",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadLatent"
+   },
+   "widgets_values": [
+    "courtroom_v_00001_.latent"
+   ],
+   "widgets_values_named": {
+    "latent": "courtroom_v_00001_.latent"
+   }
+  },
+  {
+   "id": 331,
+   "type": "LoadLatent",
+   "pos": [
+    1700,
+    110
+   ],
+   "size": [
+    400,
+    60
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "latent",
+     "localized_name": "Latent",
+     "name": "latent",
+     "type": "COMBO",
+     "widget": {
+      "name": "latent"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "LATENT",
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      30
+     ]
+    }
+   ],
+   "title": "读一采的声音 latent",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "LoadLatent"
+   },
+   "widgets_values": [
+    "courtroom_a_00001_.latent"
+   ],
+   "widgets_values_named": {
+    "latent": "courtroom_a_00001_.latent"
+   }
+  },
+  {
+   "id": 332,
+   "type": "SolidMask",
+   "pos": [
+    1700,
+    220
+   ],
+   "size": [
+    400,
+    110
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "value",
+     "localized_name": "明度",
+     "name": "value",
+     "type": "FLOAT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    },
+    {
+     "label": "width",
+     "localized_name": "宽度",
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "label": "height",
+     "localized_name": "高度",
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "label": "MASK",
+     "localized_name": "遮罩",
+     "name": "MASK",
+     "type": "MASK",
+     "links": [
+      31
+     ]
+    }
+   ],
+   "title": "遮罩 0：锁住声音",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "SolidMask"
+   },
+   "widgets_values": [
+    0,
+    64,
+    64
+   ],
+   "widgets_values_named": {
+    "value": 0,
+    "width": 64,
+    "height": 64
+   }
+  },
+  {
+   "id": 333,
+   "type": "SetLatentNoiseMask",
+   "pos": [
+    1700,
+    380
+   ],
+   "size": [
+    400,
+    50
+   ],
+   "flags": {},
+   "order": 21,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "samples",
+     "localized_name": "Latent",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 30
+    },
+    {
+     "label": "mask",
+     "localized_name": "遮罩",
+     "name": "mask",
+     "type": "MASK",
+     "link": 31
+    }
+   ],
+   "outputs": [
+    {
+     "label": "LATENT",
+     "localized_name": "Latent",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      19
+     ]
+    }
+   ],
+   "title": "声音不重算",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "SetLatentNoiseMask"
+   }
+  },
+  {
+   "id": 340,
+   "type": "VAEDecode",
+   "pos": [
+    2160,
+    480
+   ],
+   "size": [
+    400,
+    50
+   ],
+   "flags": {},
+   "order": 30,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "samples",
+     "localized_name": "Latent",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 32
+    },
+    {
+     "label": "vae",
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 33
+    }
+   ],
+   "outputs": [
+    {
+     "label": "IMAGE",
+     "localized_name": "图像",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      28
+     ]
+    }
+   ],
+   "title": "解码画面",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "VAEDecode"
+   }
+  },
+  {
+   "id": 341,
+   "type": "VAEDecodeAudio",
+   "pos": [
+    2160,
+    580
+   ],
+   "size": [
+    400,
+    50
+   ],
+   "flags": {},
+   "order": 31,
+   "mode": 0,
+   "inputs": [
+    {
+     "label": "samples",
+     "localized_name": "Latent",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 34
+    },
+    {
+     "label": "vae",
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 35
+    }
+   ],
+   "outputs": [
+    {
+     "label": "AUDIO",
+     "localized_name": "音频",
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      29
+     ]
+    }
+   ],
+   "title": "解码声音",
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.45.1",
+    "Node name for S&R": "VAEDecodeAudio"
+   }
+  },
+  {
+   "id": 342,
+   "type": "Note",
+   "pos": [
+    -560,
+    0
+   ],
+   "size": [
+    500,
+    620
+   ],
+   "flags": {},
+   "order": 17,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "title": "先看这里",
+   "properties": {},
+   "widgets_values": [
+    "二采：把挑中的那条一采放大到 2MP，再跑 16 步补细节。\n\n1. 把一采存的两个 .latent 从 ComfyUI\\output\\latents\\ 复制到 ComfyUI\\input\\。\n2. 在「4 读一采结果」里选中这两个文件，_v 是画面，_a 是声音。\n3. 提示词、参考图、顺序、时长、画幅、种子，都要和那条一采一模一样，不然对不上。\n4. 很慢，适合睡觉时挂机跑。\n\n声音直接沿用一采的，不重新算，台词和口型才对得上。"
+   ],
+   "widgets_values_named": {
+    "text": "二采：把挑中的那条一采放大到 2MP，再跑 16 步补细节。\n\n1. 把一采存的两个 .latent 从 ComfyUI\\output\\latents\\ 复制到 ComfyUI\\input\\。\n2. 在「4 读一采结果」里选中这两个文件，_v 是画面，_a 是声音。\n3. 提示词、参考图、顺序、时长、画幅、种子，都要和那条一采一模一样，不然对不上。\n4. 很慢，适合睡觉时挂机跑。\n\n声音直接沿用一采的，不重新算，台词和口型才对得上。"
+   },
+   "color": "#432",
+   "bgcolor": "#653"
+  }
+ ],
+ "links": [
+  [
+   1,
+   132,
+   0,
+   131,
+   0,
+   "FLOAT"
+  ],
+  [
+   6,
+   128,
+   0,
+   136,
+   0,
+   "CLIP"
+  ],
+  [
+   7,
+   119,
+   0,
+   136,
+   1,
+   "VAE"
+  ],
+  [
+   8,
+   120,
+   0,
+   136,
+   2,
+   "VAE"
+  ],
+  [
+   9,
+   140,
+   0,
+   136,
+   3,
+   "IMAGE"
+  ],
+  [
+   10,
+   141,
+   0,
+   136,
+   4,
+   "IMAGE"
+  ],
+  [
+   11,
+   142,
+   0,
+   136,
+   5,
+   "IMAGE"
+  ],
+  [
+   12,
+   143,
+   0,
+   136,
+   6,
+   "IMAGE"
+  ],
+  [
+   2,
+   138,
+   0,
+   136,
+   11,
+   "STRING"
+  ],
+  [
+   3,
+   115,
+   0,
+   136,
+   12,
+   "INT"
+  ],
+  [
+   4,
+   115,
+   1,
+   136,
+   13,
+   "INT"
+  ],
+  [
+   5,
+   131,
+   1,
+   136,
+   14,
+   "INT"
+  ],
+  [
+   13,
+   127,
+   0,
+   201,
+   0,
+   "MODEL"
+  ],
+  [
+   14,
+   201,
+   0,
+   202,
+   0,
+   "MODEL"
+  ],
+  [
+   15,
+   202,
+   0,
+   203,
+   0,
+   "MODEL"
+  ],
+  [
+   16,
+   203,
+   0,
+   206,
+   0,
+   "MODEL"
+  ],
+  [
+   17,
+   330,
+   0,
+   211,
+   0,
+   "LATENT"
+  ],
+  [
+   18,
+   211,
+   0,
+   212,
+   0,
+   "LATENT"
+  ],
+  [
+   19,
+   333,
+   0,
+   212,
+   1,
+   "LATENT"
+  ],
+  [
+   20,
+   129,
+   0,
+   225,
+   0,
+   "NOISE"
+  ],
+  [
+   21,
+   226,
+   0,
+   225,
+   1,
+   "GUIDER"
+  ],
+  [
+   22,
+   123,
+   0,
+   225,
+   2,
+   "SAMPLER"
+  ],
+  [
+   23,
+   220,
+   0,
+   225,
+   3,
+   "SIGMAS"
+  ],
+  [
+   24,
+   212,
+   0,
+   225,
+   4,
+   "LATENT"
+  ],
+  [
+   25,
+   227,
+   0,
+   226,
+   0,
+   "MODEL"
+  ],
+  [
+   26,
+   136,
+   0,
+   226,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   27,
+   206,
+   0,
+   227,
+   0,
+   "MODEL"
+  ],
+  [
+   28,
+   340,
+   0,
+   301,
+   0,
+   "IMAGE"
+  ],
+  [
+   29,
+   341,
+   0,
+   301,
+   1,
+   "AUDIO"
+  ],
+  [
+   30,
+   331,
+   0,
+   333,
+   0,
+   "LATENT"
+  ],
+  [
+   31,
+   332,
+   0,
+   333,
+   1,
+   "MASK"
+  ],
+  [
+   32,
+   225,
+   0,
+   340,
+   0,
+   "LATENT"
+  ],
+  [
+   33,
+   119,
+   0,
+   340,
+   1,
+   "VAE"
+  ],
+  [
+   34,
+   225,
+   0,
+   341,
+   0,
+   "LATENT"
+  ],
+  [
+   35,
+   120,
+   0,
+   341,
+   1,
+   "VAE"
+  ]
+ ],
+ "groups": [
+  {
+   "id": 1,
+   "title": "1 模型（和一采一样）",
+   "bounding": [
+    -15,
+    -90,
+    400,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  },
+  {
+   "id": 2,
+   "title": "2 和一采填成一模一样",
+   "bounding": [
+    425,
+    -90,
+    520,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  },
+  {
+   "id": 3,
+   "title": "3 参考图（和一采一样）",
+   "bounding": [
+    985,
+    -90,
+    670,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  },
+  {
+   "id": 4,
+   "title": "4 读一采结果，放大",
+   "bounding": [
+    1685,
+    -90,
+    420,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  },
+  {
+   "id": 5,
+   "title": "5 二采",
+   "bounding": [
+    2145,
+    -90,
+    420,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  },
+  {
+   "id": 6,
+   "title": "6 输出",
+   "bounding": [
+    2605,
+    -90,
+    440,
+    1320
+   ],
+   "color": "#3f789e",
+   "flags": {}
+  }
+ ],
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}

@@ -1,0 +1,52 @@
+﻿年历与沉默的摇镜
+时长：15 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/女律师（被告方）.png
+图2（Picture 2）：1-人物图/证人.png
+图3（Picture 3）：1-人物图/陪审员.png
+图4（Picture 4）：1-人物图/原告老画家.png
+图5（Picture 5）：3-站位图/2-女律师站到证人面前.png
+
+【中文分镜，给人看的】
+镜一　1 秒全景，固定机位，和站位图同一个画面。所有人都在自己的位置上，一动不动，没人说话。
+
+镜二　切到：越过证人的肩膀（画面右）看女律师。她在左边，把一本翻开的旧年历放在他面前，低头朝右看他。身后两桌的人都坐回去了。
+女律师："The moon set at ten that night."（那天晚上，月亮十点就落了。）
+
+镜三　切到：一镜到底，慢慢往右摇，没有人说话。从高处的法官和书记员开始，经过女律师和证人，停在陪审席，红外套女人慢慢坐直，朝左盯着证人。
+
+镜四　切到：切回老画家近景。陪审员都开始怀疑证人了，只有她没动，还在朝右瞪着被告。没说话。
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 1>.
+<Subject 2> is the young blond male witness in a yellow sweater shown in <Picture 2>.
+<Subject 3> is the Asian female juror with black shoulder-length hair, black-framed glasses and a red jacket shown in <Picture 3>.
+<Subject 4> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 4>.
+<Subject 5> is the courtroom shown in <Picture 5>.
+<Picture 5> also defines where everyone is: the judge high at the bench in the center back; the red-haired clerk in green at the desk on the left; the blond witness in yellow in the witness box just right of the bench; seven jurors in two rows in the jury box along the right wall, the one with glasses at the left end of the front row; the woman lawyer in navy standing in front of the witness box, a little to the left of the witness, facing him, her chair empty; the defendant in orange alone at the left front table next to the aisle; the plaintiff in purple next to the aisle and the bald lawyer in grey at the right front table. It is only a map of positions: each shot uses its own camera position described below.
+
+summary:
+[reference generation] The target video shows a heated moment of a courtroom trial in <Subject 5>, cutting between the people in the room while everyone keeps the position defined in <Picture 5>. It has 4 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.
+<Subject 4>: fully_preserved - identity, hair and outfit directly from <Picture 4>.
+<Subject 5>: fully_preserved - room layout, furniture and materials directly from <Picture 5>.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 5>. Everyone is in the exact place shown in <Picture 5> and all of them hold completely still, silent, lips closed. This lasts one second and only shows who is where.
+[Shot 2] At 00:01.000, the shot cuts to an external over-the-shoulder shot, Medium Close-up, Static Shot. The back of the head and shoulder of <Subject 2> are softly out of focus in the right foreground. In sharp focus on the left side of the frame, <Subject 1> stands in front of the witness box, lays a small old printed almanac open on the wooden ledge in front of him and looks down toward the right side of the frame into his eyes. Behind her are the two front tables with everyone seated again. <Subject 1> (S1), in a calm, low alto voice, crisp and unhurried, quietly, letting each word land, says: <d>[English] The moon set at ten that night.</d> She closes her lips.
+[Shot 3] At 00:05.400, the shot cuts to a Medium Wide Shot, Pan Right, one slow continuous move with no cuts. The camera is in the open floor in front of the two front tables, so the tables and the people at them are behind the camera and never visible. It opens on the judge high at his bench with the red-haired clerk below him on the left and <Subject 1> standing in front of the witness box facing <Subject 2>. No one speaks and no one moves. The camera pans slowly to the right: the judge and the clerk leave the frame on the left, <Subject 1> and <Subject 2> pass, and it stops on the jury box, where <Subject 3> at the left end of the front row slowly sits up straight and stares toward the left side of the frame, at the witness.
+[Shot 4] At 00:12.200, the shot cuts to a Close-up, Static Shot, seen from across the center aisle. <Subject 4> sits at the right front table on the right side of the frame, exactly as before, still staring toward the right side of the frame at the defendant. She has not looked at the witness once. The same narrow bar of pale light lies across her eyes. She does not speak; her lips stay closed.
+
+overall_soundscape:
+Courtroom room tone, a thin book laid on wood, then near silence.
+
+non_diegetic_music:
+N/A

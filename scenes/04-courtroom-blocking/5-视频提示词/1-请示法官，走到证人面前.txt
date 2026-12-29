@@ -1,0 +1,51 @@
+﻿请示法官，走到证人面前
+时长：14 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/女律师（被告方）.png
+图2（Picture 2）：1-人物图/法官.png
+图3（Picture 3）：1-人物图/原告老画家.png
+图4（Picture 4）：3-站位图/1-开场-全员坐着.png
+
+【中文分镜，给人看的】
+镜一　全景，固定机位。头1秒所有人都坐在自己的位置上，一动不动。然后女律师在自己座位前站起来，抬头看向高处的法官。其他人都坐着没动。
+女律师："Your Honor,"（法官阁下，）
+
+镜二　切到：切到女律师正面中景，单人。她抬头朝右上方看着法官，接着说完。
+女律师："may I approach the witness?"（我可以走近证人吗？）
+
+镜三　切到：法官近景，单人，在画面右边，朝左下看了她一眼，点头。
+法官："You may."（可以。）
+
+镜四　切到：机位在原告右边，越过原告拍。先朝窗那边拍：原告坐着，白发和肩膀又大又暗，虚在画面右边；后面是被告那张桌子，背对亮窗。女律师离开座位，从被告身后绕出来，沿过道往右走，镜头在原告肩后跟着她往右摇，直到法官席和证人席进画，她在证人面前停下。原告一直坐着不动。一路没人说话，只有脚步声。
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 1>.
+<Subject 2> is the elderly Black male judge with short white hair in a black robe shown in <Picture 2>.
+<Subject 3> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 3>.
+<Subject 4> is the courtroom shown in <Picture 4>.
+<Picture 4> defines where everyone sits: the judge high at the bench in the center back, the red-haired clerk in green at the desk on the left, the blond witness in yellow in the witness box just right of the bench, seven jurors in two rows in the jury box along the right wall, the woman lawyer in navy and the defendant in orange at the left front table with the defendant next to the aisle, the plaintiff in purple and the bald lawyer in grey at the right front table with the plaintiff next to the aisle.
+
+summary:
+[reference generation] An American courtroom trial in <Subject 4>. The woman lawyer stands, asks the judge for permission, and walks to the witness, seen from beside the plaintiff. It has 4 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.
+<Subject 4>: fully_preserved - room layout, furniture and materials directly from <Picture 4>.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed. <Subject 1> is the only person who stands up or walks; everyone else stays seated in the same seat in every shot.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 4>. For the first full second, everyone sits in their exact place and all of them hold completely still, silent, lips closed. Only then <Subject 1> rises from her chair at the left front table and stays standing at her place, her head raised toward the judge. <Subject 1> (S1), in a calm, low alto voice, crisp and unhurried, says: <d>[English] Your Honor,</d> The line continues seamlessly across the cut.
+[Shot 2] At 00:03.200, the shot cuts to a Medium Shot, Static Shot, of <Subject 1> alone, seen from the front. She stands behind her table, looking up toward the right side of the frame at the judge, who is not visible. Behind her, out of focus, are a low wooden rail, dark wooden public benches with a few people, and the tall blinded windows. <Subject 1> (S1), politely and steadily, says: <d>[English] may I approach the witness?</d> She closes her lips and waits.
+[Shot 3] At 00:05.800, the shot cuts to a Close-up, Static Shot, of <Subject 2> alone at his high bench, on the right side of the frame, looking down toward the lower left side of the frame at the lawyer, who is not visible. He considers her for a moment and gives one small nod. <Subject 2> (S2), in a deep, slow bass voice, says: <d>[English] You may.</d> He closes his lips.
+[Shot 4] At 00:07.800, the shot cuts to an external over-the-shoulder shot, Medium Wide Shot, Pan Right, one continuous move. The camera is at the right front table, at seated eye level, just behind the right shoulder of <Subject 3>. It first faces the window wall on the left side of the room: the back of the white hair and the purple shoulder of <Subject 3>, seated, are large, dark and softly out of focus in the right foreground, and beyond her, across the center aisle, the left front table with the seated defendant in orange stands against the bright blinded windows. In focus there, <Subject 1> leaves her place, passes behind the back of the defendant's chair, comes into the open center aisle and walks along it toward the front of the room, from left to right in the frame. She walks around the tables, never through them. The camera stays at the shoulder of <Subject 3> and slowly pans right to follow her, until the judge's bench and the witness box come into view and she stops in front of the blond witness in yellow, a little to his left, facing him. Her own chair is now empty. <Subject 3> never stands up and never walks; her blurred shoulder stays at the edge of the frame. No one speaks; all lips stay closed.
+
+overall_soundscape:
+Quiet courtroom room tone, a chair sliding back, then only slow, even footsteps on a stone floor.
+
+non_diegetic_music:
+N/A

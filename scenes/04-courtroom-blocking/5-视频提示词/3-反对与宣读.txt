@@ -1,0 +1,62 @@
+﻿反对与宣读
+时长：14 秒
+
+【参考图，按这个顺序送】
+图1（Picture 1）：1-人物图/男律师（原告方）.png
+图2（Picture 2）：1-人物图/法官.png
+图3（Picture 3）：1-人物图/女律师（被告方）.png
+图4（Picture 4）：1-人物图/书记员.png
+图5（Picture 5）：1-人物图/原告老画家.png
+图6（Picture 6）：3-站位图/2-女律师站到证人面前.png
+图7（Picture 7）：3-站位图/4-反打-只留原告那桌.png
+
+【中文分镜，给人看的】
+镜一　1 秒全景，固定机位，和站位图同一个画面。所有人都在自己的位置上，一动不动，没人说话。
+
+镜二　切到：1 秒反打全景，固定机位，和反打站位图同一个画面。男律师和原告并排坐在桌前，一动不动，没人说话。
+
+镜三　切到：和镜二同一个方向，推近。正面中景，拍原告和原告律师。原告律师在画面左侧，双手撑着桌面站起来。原告在画面右侧坐着，他一站起来说话，她就转头抬眼看着他。身后和反打图一样：木栏杆、旁听席那几个人、木板后墙，没有窗户。原告律师：「Objection! He already answered that!」（反对！他已经答过了！）
+
+镜四　切到法官的单人中近景，仰拍。画面里只有他，坐在高处的法官席上，朝画面右下方看向画面外的律师。法官：「Overruled.」（反对无效。）
+
+镜五　切到中近景。女律师站在画面右侧的证人席前，没有回头，只朝画面左侧的书记员转过头，微微抬了抬下巴。女律师：「Read that back, please.」（请念一遍。）
+
+镜六　切到书记员的单人中近景。画面里只有她，坐在桌前，低头照着手边的纸质记录念，念完抬眼朝画面右侧看。书记员：「Clearly. There was moonlight.」（看清了。有月光。）
+
+【英文提示词，送给视频模型的】
+subject_definitions:
+<Subject 1> is the bald male lawyer with glasses in a light grey suit shown in <Picture 1>.
+<Subject 2> is the elderly Black male judge with short white hair in a black robe shown in <Picture 2>.
+<Subject 3> is the woman lawyer with brown hair in a bun and a navy suit shown in <Picture 3>.
+<Subject 4> is the female court clerk with curly red hair in a dark green suit jacket shown in <Picture 4>.
+<Subject 5> is the elderly female plaintiff with long white hair in a purple shawl shown in <Picture 5>.
+<Subject 6> is the courtroom shown in <Picture 6>.
+<Picture 6> also defines where everyone is: the judge high at the bench in the center back; the red-haired clerk in green at the desk on the left; the blond witness in yellow in the witness box just right of the bench; seven jurors in two rows in the jury box along the right wall, the one with glasses at the left end of the front row; the woman lawyer in navy standing in front of the witness box, a little to the left of the witness, facing him, her chair empty; the defendant in orange alone at the left front table next to the aisle; the plaintiff in purple next to the aisle and the bald lawyer in grey at the right front table. It is only a map of positions: each shot uses its own camera position described below.
+<Picture 7> is the same courtroom seen the opposite way, from the bench toward the public seats: it shows what is in front of the camera when <Subject 1> and <Subject 5> are filmed from the front.
+
+summary:
+[reference generation] The target video shows a heated moment of a courtroom trial in <Subject 6>, cutting between the people in the room while everyone keeps the position defined in <Picture 6>. It has 6 shots.
+
+retention_analysis:
+<Subject 1>: fully_preserved - identity, hair and outfit directly from <Picture 1>.
+<Subject 2>: fully_preserved - identity, hair and outfit directly from <Picture 2>.
+<Subject 3>: fully_preserved - identity, hair and outfit directly from <Picture 3>.
+<Subject 4>: fully_preserved - identity, hair and outfit directly from <Picture 4>.
+<Subject 5>: fully_preserved - identity, hair and outfit directly from <Picture 5>.
+<Subject 6>: fully_preserved - room layout, furniture and materials directly from <Picture 6>, and from <Picture 7> for the side of the public seats.
+
+detailed_description:
+Realistic live-action American courtroom drama, natural skin, 16:9 widescreen. Look and lighting, the same in every shot: low-key film lighting with a single source, cold, pale, almost colorless daylight from the tall blinded windows on the left wall. It comes from the side and from behind through thin haze that glows softly around the windows, and lays faint slanted blind stripes on the back wall. Light falls off fast across the room: the window side is bright, the middle is dim, the far right side sinks into darkness. About seventy percent of every frame is deep brown-black shadow, never crushed to pure black. People are mostly backlit or side-backlit: dark shapes with a thin pale rim on hair and shoulders; anyone between the camera and the windows is nearly a silhouette. The face of the person speaking stays in soft shadow but readable. The globe lamps and chandeliers are only small warm points that glow by themselves and barely light anyone. Muted, low-saturation browns, faded navy, dark green and grey; soft highlight bloom, gentle contrast in the shadows. This look overrides the brighter exposure of the reference pictures.
+Each character appears only once in any frame. No subtitles or on-screen captions appear. Only the person named as speaking moves their lips; everyone else keeps their lips closed.
+[Shot 1] Wide Establishing Shot, Static Shot, matching the exact framing of <Picture 6>. Everyone is in the exact place shown in <Picture 6> and all of them hold completely still, silent, lips closed. This lasts one second and only shows who is where.
+[Shot 2] At 00:01.000, the shot cuts to the reverse Wide Shot, Static Shot, matching the exact framing of <Picture 7>. <Subject 1> and <Subject 5> sit side by side at their table and hold completely still, silent, lips closed. This lasts one second and only shows what is behind them.
+[Shot 3] At 00:02.000, the shot cuts to a Medium Two Shot, Static Shot, a frontal view of <Subject 5> and <Subject 1> at the right front table, from the same direction as [Shot 2], only closer. Behind them is exactly the background of <Picture 7>: the wooden rail, the public benches with the same few people, and the dark panelled back wall. There are no windows behind them. On the left side of the frame, <Subject 1> pushes himself up from his chair with both hands on the tabletop and stands. On the right side of the frame, <Subject 5> stays seated beside him; as he stands up and speaks, she turns her head and looks up at his face. <Subject 1> (S1), in a loud, rough baritone voice, clipped, sharply, says: <d>[English] Objection! He already answered that!</d> He closes his lips and stays standing.
+[Shot 4] At 00:04.800, the shot cuts to a single-subject Medium Close-up, Static Shot, a low angle looking up. <Subject 2> alone is in the frame, high at his bench, looking down toward the lower right side of the frame at the lawyer, who is out of frame. <Subject 2> (S2), in a deep, slow bass voice, without raising his voice, says: <d>[English] Overruled.</d> He closes his lips.
+[Shot 5] At 00:07.000, the shot cuts to a Medium Close-up, Static Shot. <Subject 3> stands in front of the witness box on the right side of the frame. She does not look back; she turns her head toward the left side of the frame, toward the clerk, and lifts her chin slightly. <Subject 3> (S3), in a calm, low alto voice, crisp and unhurried, evenly, says: <d>[English] Read that back, please.</d> She closes her lips.
+[Shot 6] At 00:09.800, the shot cuts to a single-subject Medium Close-up, Static Shot. <Subject 4> alone is in the frame, seated at her desk. She looks down at the paper record in front of her and reads from it, then raises her eyes toward the right side of the frame. <Subject 4> (S4), in a flat, even mezzo voice with no emotion, reading aloud, says: <d>[English] "Clearly. There was moonlight."</d> She closes her lips.
+
+overall_soundscape:
+Courtroom room tone, a faint rustle of paper.
+
+non_diegetic_music:
+N/A

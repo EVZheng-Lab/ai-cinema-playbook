@@ -1,0 +1,40 @@
+﻿ComfyUI 工作流 · MiniMax H3 参考图生视频
+
+两个文件
+1-一采预览.json：小图、8 步，几分钟出一条带声音的预览，用来挑卡。
+2-二采成片.json：把挑中的那条放大到 2MP，再跑 16 步补细节，一条要一个多小时，适合晚上挂机。
+（时间是在 4080 16G 上跑的）
+
+怎么用
+1. 把 json 拖进 ComfyUI 页面。
+2. 把「1-人物图」「3-站位图」里用到的图放进 ComfyUI\input\，或者在节点里点上传。
+3. 一采：换种子多抽几条，挑一条。
+4. 把挑中那条的两个 .latent（_v 是画面，_a 是声音）从 ComfyUI\output\latents\ 复制到 ComfyUI\input\。
+5. 二采：选中这两个文件。提示词、参考图、时长、画幅、种子，都要和那条一采一模一样。
+
+现在填的是第 1 组「请示法官，走到证人面前」。做其他组，照「5-视频提示词」换图、换提示词、改时长。
+参考图数量不一样时，删掉或者加上「加载图像」节点，按顺序接到 ref_image_0、1、2……
+
+ComfyUI 版本：0.45.1。H3 的节点是 ComfyUI 自带的，太老的版本没有。
+
+要另外装的插件
+- ComfyUI-KJNodes（Sage 加速，还要装 sageattention）
+- ComfyUI-VideoHelperSuite（合成视频）
+- Comfyui_Minimax_h3_latent_Upscaler，作者 LBH-123-AI（二采放大用）
+
+模型，放进 ComfyUI\models\ 下面对应的文件夹
+- diffusion_models：minimax_h3_ref2va_pruned_bf16.safetensors（37.5 GB）
+- text_encoders：qwen3vl_32b_minimax_h3_int8_convrot.safetensors（25.3 GB）
+- vae：minimax_h3_video_vae_fp16.safetensors（4.9 GB）
+- vae：minimax_h3_audio_vae_fp32.safetensors（0.6 GB）
+- loras：minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors（1.8 GB）
+- latent_upscale_models：minimax_h3_latent_upscaler_2d_conv_v1_fp16.safetensors（0.3 GB）
+
+内存不够，换小一点的两个
+- 主模型：minimax_h3_ref2va_pruned_int8_convrot.safetensors（19.5 GB）
+- 文本编码器：qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors（14.6 GB）
+
+常见问题
+- Sage 装不上：把「Sage 加速」和「H3 省显存 Sage」两个节点绕过，能跑，会慢一些，也更吃显存。
+- 二采卡在「潜空间放大」不动，显卡占满但没进度：多半是一采的模型还占着显存。重启 ComfyUI，再单独跑二采。
+- 二采爆显存：「分窗」不要关，或者把「潜空间放大」的 2 改小。
